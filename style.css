@@ -10,7 +10,7 @@ video{display:block;width:100%;height:auto;background:#111;border-radius:5px}.vi
 .additional-video{max-width:700px;margin:0 auto 24px}.qualitative-results{scroll-margin-top:24px;margin-bottom:28px}.qualitative-results h4{margin-top:12px}
 
 /* Project team identity */
-footer .team-logo{width:144px;height:auto;max-width:40vw;display:block;margin:0 auto 12px}
+footer .team-logo{width:80px;height:auto;max-width:80px;display:block;margin:0 auto 6px}
 footer .footer-credit{margin-top:8px}
 footer{padding:32px 20px 28px}
 
