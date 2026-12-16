@@ -8,3 +8,10 @@ video{display:block;width:100%;height:auto;background:#111;border-radius:5px}.vi
 #cross-domain{border-top:1px solid var(--line);margin-top:32px;padding-top:5px;scroll-margin-top:24px}.preliminary-tag{font-size:12px;font-weight:normal;color:#6e612c;background:#f8f3e1;border-radius:4px;padding:3px 7px;vertical-align:middle;margin-left:6px}.preliminary-note{font-size:15px;color:var(--muted);border-left:3px solid var(--accent);padding:10px 14px;background:#f6f6fa}.cross-domain-secondary{max-width:760px;margin:24px auto}#cross-domain figure a{display:block}
 
 .additional-video{max-width:700px;margin:0 auto 24px}.qualitative-results{scroll-margin-top:24px;margin-bottom:28px}.qualitative-results h4{margin-top:12px}
+
+/* Project team identity */
+footer .team-logo{width:144px;height:auto;max-width:40vw;display:block;margin:0 auto 12px}
+footer .footer-credit{margin-top:8px}
+footer{padding:32px 20px 28px}
+
+footer .team-wordmark{font-size:clamp(19px,2.3vw,25px);font-weight:700;letter-spacing:-.35px;color:#17191e;line-height:1.2;margin:2px 0 10px}footer .team-wordmark span{color:#6ca54f}
